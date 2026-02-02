@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Njambi, Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background stars -->
+    <div class="stars-container"></div>
+
+    <!-- Floating particles -->
+    <div class="particles-container"></div>
+
+    <!-- Main container -->
+    <div class="container">
+        <!-- Header with candles -->
+        <div class="candles-container">
+            <div class="candle">
+                <div class="flame"></div>
+                <div class="candle-body"></div>
+            </div>
+            <div class="candle">
+                <div class="flame"></div>
+                <div class="candle-body"></div>
+            </div>
+            <div class="candle">
+                <div class="flame"></div>
+                <div class="candle-body"></div>
+            </div>
+        </div>
+
+        <!-- Main message -->
+        <div class="message-box">
+            <h1 class="title">✨ Njambi ✨</h1>
+            <div class="hearts-row">
+                <span class="heart">❤️</span>
+                <span class="heart">💕</span>
+                <span class="heart">💖</span>
+            </div>
+            
+            <p class="question">Will you be my Valentine?</p>
+            
+            <div class="flowers-container">
+                <div class="flower flower-left">🌹</div>
+                <div class="flower flower-right">🌺</div>
+            </div>
+
+            <!-- Response buttons -->
+            <div class="buttons-container">
+                <button class="btn btn-yes" id="yesBtn">Yes! 💕</button>
+                <button class="btn btn-no" id="noBtn">No</button>
+            </div>
+        </div>
+
+        <!-- Rose falling animation -->
+        <div class="roses-fall" id="rosesFall"></div>
+
+        <!-- Bouquet section (money bouquet) -->
+        <div class="bouquet-section">
+            <h2 class="bouquet-title">My Virtual Bouquet for You 💐</h2>
+            <div class="money-bouquet">
+                <div class="money-note" style="--rotation: -15deg;">
+                    <div class="money-bill">💵</div>
+                    <div class="money-text">A penny for</div>
+                    <div class="money-text">your smile</div>
+                </div>
+                <div class="money-note" style="--rotation: -5deg;">
+                    <div class="money-bill">💰</div>
+                    <div class="money-text">Unlimited</div>
+                    <div class="money-text">love</div>
+                </div>
+                <div class="money-note" style="--rotation: 5deg;">
+                    <div class="money-bill">💎</div>
+                    <div class="money-text">You're</div>
+                    <div class="money-text">priceless</div>
+                </div>
+                <div class="money-note" style="--rotation: 15deg;">
+                    <div class="money-bill">💍</div>
+                    <div class="money-text">Worth every</div>
+                    <div class="money-text">moment</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating hearts -->
+        <div class="floating-hearts"></div>
+
+        <!-- Hidden celebration -->
+        <div class="celebration" id="celebration">
+            <div class="celebration-content">
+                <h2>You Made Me The Happiest! 🎉</h2>
+                <p>Njambi, you complete my world...</p>
+                <div class="confetti-container" id="confettiContainer"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
